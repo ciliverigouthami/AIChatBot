@@ -1,0 +1,2409 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "hii",
+        "hiii",
+        "hello there",
+        "hey there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "good night",
+        "how are you",
+        "how are you doing",
+        "how is it going",
+        "how are things",
+        "are you there",
+        "is anyone there",
+        "can you help me",
+        "start chat",
+        "lets chat",
+        "can we talk",
+        "hello chatbot",
+        "hi chatbot",
+        "hey chatbot",
+        "hello ai",
+        "hi ai",
+        "hey ai",
+        "good morning chatbot",
+        "good afternoon chatbot",
+        "good evening chatbot"
+      ],
+      "responses": [
+        "Hello! 👋 How can I help you today?",
+        "Hi! I'm your AI assistant. What would you like to know?",
+        "Hello! You can ask me about AI, programming, courses, careers, projects, internships, and many other topics.",
+        "Hey! I'm ready to help. Ask me anything from the topics I know."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "good bye",
+        "see you",
+        "see you later",
+        "talk to you later",
+        "exit",
+        "quit",
+        "i am leaving",
+        "end chat",
+        "close chat",
+        "stop chat",
+        "bye chatbot",
+        "goodbye chatbot",
+        "see you again",
+        "talk later",
+        "i have to go",
+        "i am done",
+        "end conversation"
+      ],
+      "responses": [
+        "Goodbye! 👋 Have a great day!",
+        "See you later! Feel free to come back whenever you need help.",
+        "Bye! Thanks for chatting with me.",
+        "Goodbye! Keep learning and keep building great projects."
+      ]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thanks a lot",
+        "thank you so much",
+        "thank u",
+        "thanks chatbot",
+        "thank you chatbot",
+        "that was helpful",
+        "you helped me",
+        "great thanks",
+        "many thanks",
+        "thanks for helping",
+        "thank you for helping",
+        "thank you for the answer",
+        "thanks for the answer",
+        "that helps",
+        "very helpful",
+        "appreciate your help",
+        "i appreciate it"
+      ],
+      "responses": [
+        "You're welcome! 😊",
+        "Happy to help!",
+        "You're very welcome. Let me know if you have another question.",
+        "Glad I could help!"
+      ]
+    },
+
+    {
+      "tag": "about_chatbot",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "tell me about yourself",
+        "what is this chatbot",
+        "what can you do",
+        "what do you do",
+        "what is your purpose",
+        "why were you created",
+        "tell me about this bot",
+        "are you a chatbot",
+        "are you an ai",
+        "are you artificial intelligence",
+        "how does this chatbot work",
+        "how were you made",
+        "what is your function",
+        "what is the purpose of this chatbot",
+        "what can this bot do",
+        "tell me about the assistant",
+        "who made you"
+      ],
+      "responses": [
+        "I am an AI-powered retrieval-based chatbot. I understand user questions by matching them with predefined patterns and provide relevant answers.",
+        "I am a website chatbot designed to answer common questions about artificial intelligence, programming, education, careers, projects, and technology.",
+        "I use predefined patterns and responses stored in an intents file to understand and answer questions."
+      ]
+    },
+
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "help me",
+        "i need help",
+        "can you help",
+        "what can i ask",
+        "what questions can i ask",
+        "how can you help me",
+        "give me some examples",
+        "what topics do you know",
+        "show me what you can do",
+        "what can i ask you",
+        "what questions do you answer",
+        "tell me what you know",
+        "what subjects do you know",
+        "give me topics",
+        "give me examples of questions",
+        "how should i ask questions",
+        "what can this chatbot answer"
+      ],
+      "responses": [
+        "I can help with AI, machine learning, Python, Java, C, HTML, CSS, JavaScript, DBMS, data structures, operating systems, networking, cloud computing, cybersecurity, projects, internships, careers, and study tips.",
+        "You can ask me questions about programming, artificial intelligence, machine learning, college topics, projects, internships, and career preparation."
+      ]
+    },
+
+    {
+      "tag": "artificial_intelligence",
+      "patterns": [
+        "what is artificial intelligence",
+        "what is ai",
+        "define artificial intelligence",
+        "define ai",
+        "explain artificial intelligence",
+        "explain ai",
+        "tell me about artificial intelligence",
+        "tell me about ai",
+        "meaning of artificial intelligence",
+        "what does ai mean",
+        "how does artificial intelligence work",
+        "how does ai work",
+        "ai definition",
+        "ai meaning",
+        "introduction to artificial intelligence",
+        "introduction to ai",
+        "what do you mean by ai",
+        "can you explain ai",
+        "can you explain artificial intelligence",
+        "why is ai important",
+        "where is ai used",
+        "applications of ai",
+        "uses of artificial intelligence",
+        "real world applications of ai",
+        "give me an example of ai",
+        "examples of artificial intelligence",
+        "advantages of ai",
+        "benefits of ai"
+      ],
+      "responses": [
+        "Artificial Intelligence (AI) is a field of computer science that enables machines to perform tasks that normally require human intelligence, such as learning, reasoning, understanding language, and recognizing patterns.",
+        "AI is the technology used to create systems that can learn from information, make decisions, solve problems, and interact with humans.",
+        "Artificial Intelligence combines algorithms, data, and computing power to create systems capable of performing intelligent tasks."
+      ]
+    },
+
+    {
+      "tag": "types_of_ai",
+      "patterns": [
+        "types of artificial intelligence",
+        "types of ai",
+        "what are the types of ai",
+        "different types of ai",
+        "classification of ai",
+        "narrow ai",
+        "general ai",
+        "super ai",
+        "what is narrow ai",
+        "what is artificial general intelligence",
+        "what is agi",
+        "what is super ai",
+        "how many types of ai are there",
+        "categories of artificial intelligence",
+        "ai types explained"
+      ],
+      "responses": [
+        "AI is commonly discussed as Narrow AI, General AI, and Super AI. Narrow AI is designed for specific tasks, while General AI would have broad human-like intelligence. Super AI is a hypothetical concept beyond human intelligence.",
+        "The most commonly used AI today is Narrow AI, which performs specific tasks such as recommendation, image recognition, translation, and chatbots."
+      ]
+    },
+
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "what is machine learning",
+        "what is ml",
+        "define machine learning",
+        "define ml",
+        "explain machine learning",
+        "explain ml",
+        "tell me about machine learning",
+        "tell me about ml",
+        "meaning of machine learning",
+        "how does machine learning work",
+        "what does machine learning mean",
+        "ml definition",
+        "ml meaning",
+        "introduction to machine learning",
+        "what do you mean by machine learning",
+        "can you explain machine learning",
+        "why is machine learning important",
+        "where is machine learning used",
+        "applications of machine learning",
+        "uses of machine learning",
+        "examples of machine learning",
+        "machine learning examples",
+        "advantages of machine learning",
+        "benefits of machine learning"
+      ],
+      "responses": [
+        "Machine Learning (ML) is a branch of AI where computers learn patterns from data and use those patterns to make predictions or decisions.",
+        "Machine learning allows a computer to learn from examples rather than requiring every rule to be manually programmed.",
+        "A machine learning system is trained using data and can then use what it learned to make predictions on new data."
+      ]
+    },
+
+    {
+      "tag": "types_of_machine_learning",
+      "patterns": [
+        "types of machine learning",
+        "what are the types of machine learning",
+        "different types of machine learning",
+        "classification of machine learning",
+        "supervised learning",
+        "unsupervised learning",
+        "reinforcement learning",
+        "what is supervised learning",
+        "what is unsupervised learning",
+        "what is reinforcement learning",
+        "how many types of machine learning",
+        "categories of machine learning",
+        "machine learning types explained",
+        "supervised vs unsupervised learning",
+        "supervised and unsupervised learning",
+        "what is semi supervised learning"
+      ],
+      "responses": [
+        "The three common types of machine learning are supervised learning, unsupervised learning, and reinforcement learning.",
+        "Supervised learning uses labelled data, unsupervised learning finds patterns in unlabeled data, and reinforcement learning learns through rewards and penalties.",
+        "Examples include classification and regression for supervised learning, clustering for unsupervised learning, and game-playing agents for reinforcement learning."
+      ]
+    },
+
+    {
+      "tag": "deep_learning",
+      "patterns": [
+        "what is deep learning",
+        "define deep learning",
+        "explain deep learning",
+        "what is dl",
+        "deep learning meaning",
+        "how does deep learning work",
+        "tell me about deep learning",
+        "what does deep learning mean",
+        "deep learning definition",
+        "introduction to deep learning",
+        "applications of deep learning",
+        "uses of deep learning",
+        "why is deep learning important",
+        "examples of deep learning",
+        "deep learning vs machine learning",
+        "difference between ml and deep learning"
+      ],
+      "responses": [
+        "Deep Learning is a branch of machine learning that uses neural networks with multiple layers to learn complex patterns from large amounts of data.",
+        "Deep learning is widely used in computer vision, speech recognition, natural language processing, recommendation systems, and generative AI."
+      ]
+    },
+
+    {
+      "tag": "neural_network",
+      "patterns": [
+        "what is a neural network",
+        "what are neural networks",
+        "explain neural network",
+        "define neural network",
+        "how does a neural network work",
+        "what is an artificial neural network",
+        "ann meaning",
+        "what is ann",
+        "neural network definition",
+        "neural network meaning",
+        "types of neural networks",
+        "applications of neural networks",
+        "uses of neural networks",
+        "why use neural networks",
+        "how neural networks learn"
+      ],
+      "responses": [
+        "A neural network is a machine learning model inspired by the way biological neurons process information. It consists of connected layers of artificial neurons.",
+        "Neural networks receive input data, process it through layers of neurons, and produce an output. During training, the network adjusts its parameters to improve its predictions."
+      ]
+    },
+
+    {
+      "tag": "natural_language_processing",
+      "patterns": [
+        "what is nlp",
+        "what is natural language processing",
+        "define nlp",
+        "explain nlp",
+        "tell me about nlp",
+        "how does nlp work",
+        "natural language processing meaning",
+        "nlp definition",
+        "nlp meaning",
+        "introduction to nlp",
+        "applications of nlp",
+        "uses of nlp",
+        "examples of nlp",
+        "why is nlp important",
+        "natural language processing in ai",
+        "how do chatbots use nlp"
+      ],
+      "responses": [
+        "Natural Language Processing (NLP) is a field of AI that enables computers to process, understand, and generate human language.",
+        "NLP is used in chatbots, translation systems, sentiment analysis, speech assistants, text classification, and search systems."
+      ]
+    },
+
+    {
+      "tag": "computer_vision",
+      "patterns": [
+        "what is computer vision",
+        "define computer vision",
+        "explain computer vision",
+        "what is cv in ai",
+        "tell me about computer vision",
+        "how does computer vision work",
+        "computer vision definition",
+        "computer vision meaning",
+        "applications of computer vision",
+        "uses of computer vision",
+        "examples of computer vision",
+        "why is computer vision important",
+        "image recognition ai",
+        "image processing ai"
+      ],
+      "responses": [
+        "Computer Vision is a field of AI that enables computers to understand information from images and videos.",
+        "Computer vision is used for image classification, face detection, object detection, medical imaging, autonomous vehicles, and quality inspection."
+      ]
+    },
+
+    {
+      "tag": "generative_ai",
+      "patterns": [
+        "what is generative ai",
+        "define generative ai",
+        "explain generative ai",
+        "what is gen ai",
+        "tell me about generative ai",
+        "how does generative ai work",
+        "what can generative ai do",
+        "generative ai meaning",
+        "generative ai definition",
+        "applications of generative ai",
+        "uses of generative ai",
+        "examples of generative ai",
+        "what is ai that generates text",
+        "what is ai that creates content",
+        "difference between ai and generative ai"
+      ],
+      "responses": [
+        "Generative AI is a type of artificial intelligence that can create new content such as text, images, audio, video, or code based on learned patterns.",
+        "Generative AI models learn patterns from large datasets and generate new content that is similar in structure to the data they were trained on."
+      ]
+    },
+
+    {
+      "tag": "data_science",
+      "patterns": [
+        "what is data science",
+        "define data science",
+        "explain data science",
+        "tell me about data science",
+        "what does a data scientist do",
+        "data science meaning",
+        "how does data science work",
+        "data science definition",
+        "introduction to data science",
+        "applications of data science",
+        "uses of data science",
+        "why is data science important",
+        "how to learn data science",
+        "data science career",
+        "skills for data science"
+      ],
+      "responses": [
+        "Data Science combines statistics, programming, mathematics, machine learning, and domain knowledge to extract useful insights from data.",
+        "A data scientist collects, cleans, analyzes, visualizes, and models data to solve practical problems and support decision-making."
+      ]
+    },
+
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "define python",
+        "explain python",
+        "tell me about python",
+        "python programming",
+        "why learn python",
+        "what is python used for",
+        "uses of python",
+        "advantages of python",
+        "python language",
+        "python definition",
+        "python meaning",
+        "introduction to python",
+        "why is python popular",
+        "why python is used",
+        "where is python used",
+        "applications of python",
+        "how to learn python",
+        "is python easy",
+        "is python good for beginners",
+        "python for ai",
+        "python for machine learning",
+        "python for data science"
+      ],
+      "responses": [
+        "Python is a high-level, interpreted programming language known for its simple syntax and wide range of libraries.",
+        "Python is widely used in web development, artificial intelligence, machine learning, data science, automation, scripting, and software development.",
+        "Python is popular among beginners because its syntax is relatively easy to read and it has a large ecosystem of libraries."
+      ]
+    },
+
+    {
+      "tag": "python_features",
+      "patterns": [
+        "features of python",
+        "python features",
+        "advantages of python programming",
+        "why is python popular",
+        "why python is used in ai",
+        "why python for machine learning",
+        "what are python features",
+        "main features of python",
+        "benefits of python",
+        "characteristics of python",
+        "python advantages and disadvantages"
+      ],
+      "responses": [
+        "Important Python features include simple syntax, interpreted execution, dynamic typing, object-oriented programming, portability, and a large library ecosystem.",
+        "Python is popular in AI and ML because libraries such as NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, and PyTorch make development easier."
+      ]
+    },
+
+    {
+      "tag": "python_libraries",
+      "patterns": [
+        "python libraries",
+        "important python libraries",
+        "libraries used in python",
+        "python libraries for ai",
+        "python libraries for machine learning",
+        "what is numpy",
+        "what is pandas",
+        "what is matplotlib",
+        "what is scikit learn",
+        "what are python packages",
+        "best python libraries",
+        "python libraries for data science",
+        "libraries for data analysis"
+      ],
+      "responses": [
+        "Common Python libraries include NumPy for numerical computing, Pandas for data manipulation, Matplotlib for visualization, and Scikit-learn for machine learning.",
+        "For AI and ML, popular Python libraries include NumPy, Pandas, Matplotlib, Scikit-learn, TensorFlow, PyTorch, and Transformers."
+      ]
+    },
+
+    {
+      "tag": "java",
+      "patterns": [
+        "what is java",
+        "define java",
+        "explain java",
+        "tell me about java",
+        "java programming",
+        "why learn java",
+        "uses of java",
+        "advantages of java",
+        "java definition",
+        "java meaning",
+        "introduction to java",
+        "where is java used",
+        "applications of java",
+        "is java easy",
+        "java for beginners"
+      ],
+      "responses": [
+        "Java is a high-level, object-oriented programming language designed to be portable across platforms through the Java Virtual Machine.",
+        "Java is widely used for enterprise software, backend development, Android development, desktop applications, and large-scale systems."
+      ]
+    },
+
+    {
+      "tag": "c_programming",
+      "patterns": [
+        "what is c",
+        "what is c programming",
+        "define c language",
+        "explain c programming",
+        "tell me about c",
+        "why learn c",
+        "uses of c programming",
+        "advantages of c",
+        "c programming definition",
+        "c language meaning",
+        "introduction to c",
+        "where is c used",
+        "applications of c",
+        "is c good for beginners"
+      ],
+      "responses": [
+        "C is a general-purpose procedural programming language known for efficiency and low-level memory control.",
+        "C is widely used in operating systems, embedded systems, system software, compilers, and performance-sensitive applications."
+      ]
+    },
+
+    {
+      "tag": "cpp",
+      "patterns": [
+        "what is c plus plus",
+        "what is cpp",
+        "what is c++",
+        "define c++",
+        "explain c++",
+        "tell me about c++",
+        "why learn c++",
+        "uses of c++",
+        "advantages of c++",
+        "c++ definition",
+        "c++ meaning",
+        "introduction to c++",
+        "where is c++ used",
+        "applications of c++"
+      ],
+      "responses": [
+        "C++ is a general-purpose programming language that extends C with features such as object-oriented programming, templates, and the Standard Template Library.",
+        "C++ is used in game development, systems programming, competitive programming, embedded systems, and performance-critical applications."
+      ]
+    },
+
+    {
+      "tag": "html",
+      "patterns": [
+        "what is html",
+        "define html",
+        "explain html",
+        "tell me about html",
+        "what is html used for",
+        "html meaning",
+        "hypertext markup language",
+        "html definition",
+        "introduction to html",
+        "why is html used",
+        "how does html work",
+        "html for beginners",
+        "what are html tags",
+        "what are html elements"
+      ],
+      "responses": [
+        "HTML stands for HyperText Markup Language. It is used to structure content on web pages.",
+        "HTML defines elements such as headings, paragraphs, links, images, forms, tables, and sections of a webpage."
+      ]
+    },
+
+    {
+      "tag": "css",
+      "patterns": [
+        "what is css",
+        "define css",
+        "explain css",
+        "tell me about css",
+        "what is css used for",
+        "css meaning",
+        "cascading style sheets",
+        "css definition",
+        "introduction to css",
+        "why is css used",
+        "how does css work",
+        "css for beginners",
+        "what can css do"
+      ],
+      "responses": [
+        "CSS stands for Cascading Style Sheets. It is used to control the appearance and layout of HTML webpages.",
+        "CSS can control colors, fonts, spacing, borders, layouts, animations, responsiveness, and many other visual aspects of a website."
+      ]
+    },
+
+    {
+      "tag": "javascript",
+      "patterns": [
+        "what is javascript",
+        "define javascript",
+        "explain javascript",
+        "tell me about javascript",
+        "what is javascript used for",
+        "javascript meaning",
+        "why learn javascript",
+        "javascript definition",
+        "introduction to javascript",
+        "how does javascript work",
+        "where is javascript used",
+        "applications of javascript",
+        "javascript for beginners",
+        "what can javascript do"
+      ],
+      "responses": [
+        "JavaScript is a programming language commonly used to make websites interactive and dynamic.",
+        "JavaScript can handle user interactions, modify webpage content, communicate with servers, validate forms, and build full web applications."
+      ]
+    },
+
+    {
+      "tag": "web_development",
+      "patterns": [
+        "what is web development",
+        "define web development",
+        "explain web development",
+        "what is website development",
+        "how to become a web developer",
+        "web development technologies",
+        "web development meaning",
+        "introduction to web development",
+        "frontend development",
+        "backend development",
+        "full stack development",
+        "what is frontend",
+        "what is backend",
+        "what is full stack"
+      ],
+      "responses": [
+        "Web development is the process of creating and maintaining websites and web applications.",
+        "Frontend development commonly uses HTML, CSS, and JavaScript, while backend development can use Python, Java, JavaScript, PHP, and other technologies."
+      ]
+    },
+
+    {
+      "tag": "flask",
+      "patterns": [
+        "what is flask",
+        "define flask",
+        "explain flask",
+        "tell me about flask",
+        "what is flask used for",
+        "python flask",
+        "why use flask",
+        "flask definition",
+        "flask meaning",
+        "introduction to flask",
+        "how does flask work",
+        "flask framework",
+        "flask for beginners",
+        "why flask is used in python"
+      ],
+      "responses": [
+        "Flask is a lightweight Python web framework used to build web applications and APIs.",
+        "Flask is useful for small to medium web applications, APIs, prototypes, and projects where developers want a simple and flexible framework."
+      ]
+    },
+
+    {
+      "tag": "database",
+      "patterns": [
+        "what is database",
+        "define database",
+        "explain database",
+        "what is db",
+        "why use databases",
+        "types of database",
+        "database meaning",
+        "database definition",
+        "introduction to database",
+        "how does a database work",
+        "why are databases important",
+        "uses of database",
+        "database examples"
+      ],
+      "responses": [
+        "A database is an organized collection of data that can be stored, managed, searched, and updated efficiently.",
+        "Databases are used by applications to store information such as users, products, transactions, records, and other structured data."
+      ]
+    },
+
+    {
+      "tag": "dbms",
+      "patterns": [
+        "what is dbms",
+        "define dbms",
+        "explain dbms",
+        "tell me about dbms",
+        "database management system",
+        "what is database management system",
+        "uses of dbms",
+        "dbms definition",
+        "dbms meaning",
+        "introduction to dbms",
+        "advantages of dbms",
+        "types of dbms",
+        "why is dbms important",
+        "dbms examples"
+      ],
+      "responses": [
+        "DBMS stands for Database Management System. It is software used to create, store, retrieve, update, and manage data in databases.",
+        "Examples of DBMS technologies include MySQL, PostgreSQL, Oracle Database, Microsoft SQL Server, and SQLite."
+      ]
+    },
+
+    {
+      "tag": "sql",
+      "patterns": [
+        "what is sql",
+        "define sql",
+        "explain sql",
+        "tell me about sql",
+        "what is sql used for",
+        "sql meaning",
+        "structured query language",
+        "sql definition",
+        "introduction to sql",
+        "why learn sql",
+        "why is sql important",
+        "sql commands",
+        "what can sql do",
+        "sql for beginners"
+      ],
+      "responses": [
+        "SQL stands for Structured Query Language. It is used to communicate with relational databases.",
+        "SQL can be used to create tables, insert data, retrieve records, update data, delete data, and combine information from multiple tables."
+      ]
+    },
+
+    {
+      "tag": "primary_key",
+      "patterns": [
+        "what is primary key",
+        "define primary key",
+        "explain primary key",
+        "what is a primary key in dbms",
+        "primary key meaning",
+        "primary key definition",
+        "why use primary key",
+        "importance of primary key",
+        "primary key in database",
+        "what does primary key do"
+      ],
+      "responses": [
+        "A primary key is a column or combination of columns that uniquely identifies each record in a database table.",
+        "A primary key must uniquely identify rows and generally cannot contain NULL values."
+      ]
+    },
+
+    {
+      "tag": "foreign_key",
+      "patterns": [
+        "what is foreign key",
+        "define foreign key",
+        "explain foreign key",
+        "what is a foreign key in dbms",
+        "foreign key meaning",
+        "foreign key definition",
+        "why use foreign key",
+        "foreign key in database",
+        "what does foreign key do",
+        "importance of foreign key"
+      ],
+      "responses": [
+        "A foreign key is a column or set of columns that references a key in another table, helping establish a relationship between tables.",
+        "Foreign keys are commonly used to maintain relationships and referential integrity between relational database tables."
+      ]
+    },
+
+    {
+      "tag": "data_structures",
+      "patterns": [
+        "what are data structures",
+        "what is data structure",
+        "define data structures",
+        "explain data structures",
+        "tell me about data structures",
+        "types of data structures",
+        "data structure meaning",
+        "data structure definition",
+        "introduction to data structures",
+        "why are data structures important",
+        "uses of data structures",
+        "examples of data structures",
+        "how to learn data structures"
+      ],
+      "responses": [
+        "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently.",
+        "Common data structures include arrays, linked lists, stacks, queues, trees, graphs, hash tables, and heaps."
+      ]
+    },
+
+    {
+      "tag": "array",
+      "patterns": [
+        "what is an array",
+        "define array",
+        "explain array",
+        "array data structure",
+        "what is array",
+        "uses of array",
+        "array definition",
+        "array meaning",
+        "how does array work",
+        "why use arrays",
+        "advantages of array",
+        "array in data structures"
+      ],
+      "responses": [
+        "An array is a data structure that stores elements in an ordered sequence, often using contiguous memory in languages such as C.",
+        "Arrays are useful when you need indexed access to a collection of elements."
+      ]
+    },
+
+    {
+      "tag": "linked_list",
+      "patterns": [
+        "what is linked list",
+        "define linked list",
+        "explain linked list",
+        "linked list data structure",
+        "types of linked list",
+        "linked list definition",
+        "linked list meaning",
+        "how does linked list work",
+        "why use linked list",
+        "advantages of linked list",
+        "linked list in data structures"
+      ],
+      "responses": [
+        "A linked list is a data structure made of nodes where each node contains data and a reference to another node.",
+        "Common types include singly linked lists, doubly linked lists, and circular linked lists."
+      ]
+    },
+
+    {
+      "tag": "stack",
+      "patterns": [
+        "what is stack",
+        "define stack data structure",
+        "explain stack",
+        "stack in data structures",
+        "what is lifo",
+        "stack definition",
+        "stack meaning",
+        "how does stack work",
+        "stack operations",
+        "push pop peek",
+        "applications of stack",
+        "uses of stack"
+      ],
+      "responses": [
+        "A stack is a linear data structure that follows the LIFO principle: Last In, First Out.",
+        "Common stack operations are push, pop, and peek. Stacks are used in function calls, undo operations, expression evaluation, and backtracking."
+      ]
+    },
+
+    {
+      "tag": "queue",
+      "patterns": [
+        "what is queue",
+        "define queue data structure",
+        "explain queue",
+        "queue in data structures",
+        "what is fifo",
+        "queue definition",
+        "queue meaning",
+        "how does queue work",
+        "queue operations",
+        "enqueue dequeue",
+        "applications of queue",
+        "uses of queue"
+      ],
+      "responses": [
+        "A queue is a linear data structure that follows the FIFO principle: First In, First Out.",
+        "Queues are used in scheduling, buffering, task processing, and breadth-first search."
+      ]
+    },
+
+    {
+      "tag": "algorithm",
+      "patterns": [
+        "what is algorithm",
+        "define algorithm",
+        "explain algorithm",
+        "what are algorithms",
+        "algorithm meaning",
+        "why are algorithms important",
+        "algorithm definition",
+        "introduction to algorithms",
+        "how does an algorithm work",
+        "types of algorithms",
+        "examples of algorithms",
+        "why learn algorithms"
+      ],
+      "responses": [
+        "An algorithm is a finite sequence of clear steps used to solve a problem or perform a computation.",
+        "Good algorithms aim to solve problems correctly and efficiently while using reasonable time and memory."
+      ]
+    },
+
+    {
+      "tag": "time_complexity",
+      "patterns": [
+        "what is time complexity",
+        "define time complexity",
+        "explain time complexity",
+        "what is big o",
+        "big o notation",
+        "what is o n",
+        "what is o of n",
+        "time complexity meaning",
+        "time complexity definition",
+        "why time complexity is important",
+        "space complexity",
+        "what is space complexity",
+        "big o notation explained",
+        "complexity analysis"
+      ],
+      "responses": [
+        "Time complexity describes how the running time of an algorithm grows as the input size increases.",
+        "Big-O notation is commonly used to describe an upper-bound growth rate, such as O(1), O(log n), O(n), O(n log n), and O(n²)."
+      ]
+    },
+
+    {
+      "tag": "operating_system",
+      "patterns": [
+        "what is operating system",
+        "what is os",
+        "define operating system",
+        "explain operating system",
+        "tell me about operating systems",
+        "what does an operating system do",
+        "types of operating systems",
+        "operating system definition",
+        "operating system meaning",
+        "introduction to operating system",
+        "why is operating system important",
+        "functions of operating system",
+        "uses of operating system",
+        "examples of operating systems"
+      ],
+      "responses": [
+        "An operating system is system software that manages computer hardware and provides services for applications and users.",
+        "Examples include Windows, Linux, macOS, Android, and iOS. Operating systems manage processes, memory, files, devices, and security."
+      ]
+    },
+
+    {
+      "tag": "process",
+      "patterns": [
+        "what is process in operating system",
+        "define process",
+        "what is a process",
+        "process in os",
+        "explain process",
+        "process definition",
+        "process meaning",
+        "how does a process work",
+        "process states",
+        "process management"
+      ],
+      "responses": [
+        "A process is a program that is currently executing. It has its own execution state and resources managed by the operating system.",
+        "The operating system creates, schedules, manages, and terminates processes."
+      ]
+    },
+
+    {
+      "tag": "thread",
+      "patterns": [
+        "what is thread",
+        "what is thread in os",
+        "define thread",
+        "explain thread",
+        "process vs thread",
+        "thread definition",
+        "thread meaning",
+        "how does thread work",
+        "what is multithreading",
+        "thread in operating system"
+      ],
+      "responses": [
+        "A thread is a unit of execution within a process. Multiple threads can exist within the same process and share many resources.",
+        "Threads are useful for performing multiple activities concurrently within an application."
+      ]
+    },
+
+    {
+      "tag": "computer_network",
+      "patterns": [
+        "what is computer network",
+        "define computer network",
+        "explain computer network",
+        "what is networking",
+        "tell me about computer networks",
+        "networking meaning",
+        "network definition",
+        "network meaning",
+        "types of computer networks",
+        "why are computer networks important",
+        "uses of networking",
+        "applications of networking"
+      ],
+      "responses": [
+        "A computer network is a group of connected devices that communicate and share data and resources.",
+        "Networks can range from small local networks to large global networks such as the Internet."
+      ]
+    },
+
+    {
+      "tag": "internet",
+      "patterns": [
+        "what is internet",
+        "define internet",
+        "explain internet",
+        "how does internet work",
+        "what is the internet",
+        "internet meaning",
+        "internet definition",
+        "how does the internet work",
+        "why is internet important",
+        "uses of internet",
+        "what is internet used for"
+      ],
+      "responses": [
+        "The Internet is a global network of interconnected computer networks that communicate using standardized protocols.",
+        "The Internet allows devices around the world to exchange information and access services such as websites, email, and online applications."
+      ]
+    },
+
+    {
+      "tag": "http",
+      "patterns": [
+        "what is http",
+        "define http",
+        "explain http",
+        "what is https",
+        "difference between http and https",
+        "http meaning",
+        "https meaning",
+        "http definition",
+        "https definition",
+        "how does http work",
+        "why is https used",
+        "what is web protocol"
+      ],
+      "responses": [
+        "HTTP stands for HyperText Transfer Protocol and is used for communication between web clients and servers.",
+        "HTTPS is HTTP protected with encryption using TLS, helping protect data exchanged between a browser and a website."
+      ]
+    },
+
+    {
+      "tag": "cloud_computing",
+      "patterns": [
+        "what is cloud computing",
+        "define cloud computing",
+        "explain cloud computing",
+        "tell me about cloud computing",
+        "what is cloud",
+        "cloud computing meaning",
+        "how does cloud computing work",
+        "cloud computing definition",
+        "cloud meaning",
+        "introduction to cloud computing",
+        "why is cloud computing important",
+        "uses of cloud computing",
+        "applications of cloud computing",
+        "advantages of cloud computing"
+      ],
+      "responses": [
+        "Cloud computing provides computing resources such as servers, storage, databases, networking, and software over the Internet.",
+        "Cloud computing allows organizations to use computing resources without managing all physical infrastructure themselves."
+      ]
+    },
+
+    {
+      "tag": "cloud_services",
+      "patterns": [
+        "types of cloud services",
+        "what are cloud service models",
+        "iaas paas saas",
+        "what is iaas",
+        "what is paas",
+        "what is saas",
+        "cloud service models",
+        "iaas meaning",
+        "paas meaning",
+        "saas meaning",
+        "difference between iaas paas saas",
+        "cloud models",
+        "types of cloud computing services"
+      ],
+      "responses": [
+        "The common cloud service models are IaaS, PaaS, and SaaS. IaaS provides infrastructure, PaaS provides a platform for application development, and SaaS provides ready-to-use software.",
+        "Examples include virtual machines for IaaS, application platforms for PaaS, and web-based applications for SaaS."
+      ]
+    },
+
+    {
+      "tag": "cybersecurity",
+      "patterns": [
+        "what is cybersecurity",
+        "define cybersecurity",
+        "explain cybersecurity",
+        "tell me about cybersecurity",
+        "what is cyber security",
+        "cybersecurity meaning",
+        "cybersecurity definition",
+        "introduction to cybersecurity",
+        "why is cybersecurity important",
+        "uses of cybersecurity",
+        "cybersecurity basics",
+        "what does cybersecurity protect"
+      ],
+      "responses": [
+        "Cybersecurity is the practice of protecting computers, networks, applications, and data from unauthorized access, attacks, and damage.",
+        "Important cybersecurity areas include authentication, access control, encryption, secure software development, network security, and threat detection."
+      ]
+    },
+
+    {
+      "tag": "encryption",
+      "patterns": [
+        "what is encryption",
+        "define encryption",
+        "explain encryption",
+        "what is decryption",
+        "encryption meaning",
+        "why is encryption important",
+        "encryption definition",
+        "how does encryption work",
+        "why use encryption",
+        "data encryption",
+        "what is encrypted data"
+      ],
+      "responses": [
+        "Encryption converts readable data into a protected form so that unauthorized people cannot easily understand it.",
+        "Encryption is widely used to protect sensitive information during storage and transmission."
+      ]
+    },
+
+    {
+      "tag": "software_engineering",
+      "patterns": [
+        "what is software engineering",
+        "define software engineering",
+        "explain software engineering",
+        "tell me about software engineering",
+        "software engineering meaning",
+        "software engineering definition",
+        "introduction to software engineering",
+        "why is software engineering important",
+        "software engineering process",
+        "software development principles"
+      ],
+      "responses": [
+        "Software engineering is the systematic approach to designing, developing, testing, deploying, and maintaining software.",
+        "Software engineering uses processes, tools, design principles, testing, documentation, and project management to build reliable software."
+      ]
+    },
+
+    {
+      "tag": "sdlc",
+      "patterns": [
+        "what is sdlc",
+        "define sdlc",
+        "explain sdlc",
+        "software development life cycle",
+        "what are sdlc phases",
+        "stages of software development",
+        "sdlc meaning",
+        "sdlc definition",
+        "phases of sdlc",
+        "software development lifecycle",
+        "why is sdlc important"
+      ],
+      "responses": [
+        "SDLC stands for Software Development Life Cycle. Common phases include planning, requirements analysis, design, implementation, testing, deployment, and maintenance.",
+        "SDLC provides a structured process for developing and maintaining software."
+      ]
+    },
+
+    {
+      "tag": "git",
+      "patterns": [
+        "what is git",
+        "define git",
+        "explain git",
+        "tell me about git",
+        "what is version control",
+        "git meaning",
+        "why use git",
+        "git definition",
+        "introduction to git",
+        "how does git work",
+        "git commands",
+        "why is git important",
+        "what is git used for"
+      ],
+      "responses": [
+        "Git is a distributed version control system used to track changes in source code and collaborate on software projects.",
+        "Git allows developers to create commits, branches, merge changes, and maintain a history of a project's code."
+      ]
+    },
+
+    {
+      "tag": "github",
+      "patterns": [
+        "what is github",
+        "define github",
+        "explain github",
+        "tell me about github",
+        "what is github used for",
+        "github meaning",
+        "difference between git and github",
+        "github definition",
+        "introduction to github",
+        "how does github work",
+        "why use github",
+        "what is github repository",
+        "what is a github repo",
+        "how to use github"
+      ],
+      "responses": [
+        "GitHub is a platform for hosting Git repositories and collaborating on software projects.",
+        "Git is the version control system, while GitHub is an online platform that provides repository hosting, collaboration, issues, pull requests, and other development tools."
+      ]
+    },
+
+    {
+      "tag": "debugging",
+      "patterns": [
+        "what is debugging",
+        "define debugging",
+        "explain debugging",
+        "how to debug code",
+        "what is a bug in programming",
+        "how do i fix errors in code",
+        "debugging definition",
+        "debugging meaning",
+        "why is debugging important",
+        "how can i debug python",
+        "how to find errors in code",
+        "how to fix programming errors"
+      ],
+      "responses": [
+        "Debugging is the process of finding, understanding, and fixing errors or unexpected behavior in a program.",
+        "A good debugging process includes reading the error message, identifying the failing section, reproducing the problem, testing possible fixes, and verifying the result."
+      ]
+    },
+
+    {
+      "tag": "programming",
+      "patterns": [
+        "what is programming",
+        "define programming",
+        "explain programming",
+        "how to learn programming",
+        "what is coding",
+        "difference between coding and programming",
+        "how can i learn coding",
+        "programming definition",
+        "programming meaning",
+        "introduction to programming",
+        "why learn programming",
+        "how do i start programming",
+        "programming for beginners",
+        "how to become a programmer"
+      ],
+      "responses": [
+        "Programming is the process of writing instructions that a computer can execute to solve problems or perform tasks.",
+        "To learn programming, start with one language, learn variables and control flow, practice small problems, build projects, and gradually study data structures and algorithms."
+      ]
+    },
+
+    {
+      "tag": "college_course",
+      "patterns": [
+        "what courses are available",
+        "which courses are available",
+        "available courses",
+        "what can i study",
+        "what degree courses are available",
+        "tell me about courses",
+        "what programs are available",
+        "courses offered",
+        "what courses do you offer",
+        "what programs do you have",
+        "which programs are available",
+        "what can i study here",
+        "available degree programs",
+        "courses list"
+      ],
+      "responses": [
+        "Available courses depend on the institution. Common technology programs include Computer Science, Artificial Intelligence and Machine Learning, Information Technology, Electronics, and related fields.",
+        "Please check the specific institution's official course list for the current programs and eligibility requirements."
+      ]
+    },
+
+    {
+      "tag": "aiml_course",
+      "patterns": [
+        "what is aiml course",
+        "tell me about aiml course",
+        "what is artificial intelligence and machine learning course",
+        "aiml degree",
+        "aiml branch",
+        "what do we study in aiml",
+        "subjects in aiml",
+        "aiml subjects",
+        "what is ai ml course",
+        "ai ml branch",
+        "ai and ml course",
+        "what subjects are in aiml",
+        "what will i learn in aiml",
+        "aiml curriculum",
+        "aiml course details"
+      ],
+      "responses": [
+        "An AIML course focuses on artificial intelligence, machine learning, programming, mathematics, data science, algorithms, and intelligent systems.",
+        "Typical AIML studies may include Python, data structures, databases, machine learning, deep learning, computer vision, NLP, statistics, and AI applications."
+      ]
+    },
+
+    {
+      "tag": "admission",
+      "patterns": [
+        "how can i apply",
+        "how to apply",
+        "admission process",
+        "how do i get admission",
+        "admission",
+        "application process",
+        "how to join",
+        "how can i get admission",
+        "college admission",
+        "how to take admission",
+        "how do admissions work",
+        "how can i join the course",
+        "how do i apply for a course",
+        "admission procedure",
+        "apply for admission",
+        "where can i apply"
+      ],
+      "responses": [
+        "The admission process depends on the institution and course. It generally involves checking eligibility, submitting an application, and completing the required admission formalities.",
+        "For accurate admission dates, procedures, and requirements, check the institution's official admission information."
+      ]
+    },
+
+    {
+      "tag": "eligibility",
+      "patterns": [
+        "what is eligibility",
+        "eligibility",
+        "who can apply",
+        "admission eligibility",
+        "eligibility criteria",
+        "am i eligible",
+        "what are the eligibility requirements",
+        "course eligibility",
+        "eligibility requirements",
+        "who is eligible",
+        "what qualifications are required",
+        "what are the admission requirements",
+        "academic eligibility",
+        "eligibility for course"
+      ],
+      "responses": [
+        "Eligibility depends on the specific course and institution. Check the official admission requirements for the latest criteria.",
+        "Different programs may have different academic requirements, so the official course eligibility information should be checked before applying."
+      ]
+    },
+
+    {
+      "tag": "fees",
+      "patterns": [
+        "what are the fees",
+        "course fees",
+        "fee structure",
+        "how much does it cost",
+        "fees",
+        "tuition fees",
+        "college fees",
+        "course fee",
+        "how much is the fee",
+        "what is the fee",
+        "how much are the fees",
+        "total course fee",
+        "annual fees",
+        "semester fees",
+        "fee details",
+        "tuition cost",
+        "education fees"
+      ],
+      "responses": [
+        "Course fees vary depending on the institution and program. Please check the official fee structure for accurate current information.",
+        "For exact tuition and other charges, contact the institution's administration or check its official website."
+      ]
+    },
+
+    {
+      "tag": "internship",
+      "patterns": [
+        "are internships available",
+        "internship",
+        "internships",
+        "how can i get an internship",
+        "tell me about internships",
+        "internship opportunities",
+        "why are internships important",
+        "how to find internship",
+        "where can i find internships",
+        "internship for students",
+        "internships for freshers",
+        "how to apply for internship",
+        "internship preparation",
+        "technical internship",
+        "summer internship",
+        "online internship"
+      ],
+      "responses": [
+        "Internships provide practical experience and help students understand how technical skills are used in real projects.",
+        "To find an internship, build projects, prepare a resume, maintain a professional profile, apply through internship platforms, and contact companies or organizations."
+      ]
+    },
+
+    {
+      "tag": "resume",
+      "patterns": [
+        "how to make a resume",
+        "resume for fresher",
+        "how to write a resume",
+        "what should i put in my resume",
+        "resume tips",
+        "fresher resume",
+        "what should a resume contain",
+        "how to create resume",
+        "how to build resume",
+        "resume format",
+        "resume for students",
+        "resume for software engineer",
+        "resume for ai ml student",
+        "good resume for fresher",
+        "professional resume",
+        "ats resume",
+        "how to make ats resume"
+      ],
+      "responses": [
+        "A fresher resume can include contact information, career objective or summary, education, technical skills, projects, internships, certifications, achievements, and relevant extracurricular activities.",
+        "Keep a fresher resume clear and concise, highlight projects and technical skills, and tailor it to the job you are applying for."
+      ]
+    },
+
+    {
+      "tag": "career",
+      "patterns": [
+        "what career options are available",
+        "career options after aiml",
+        "career options in ai",
+        "jobs after aiml",
+        "what jobs can i get",
+        "career in artificial intelligence",
+        "career in machine learning",
+        "what can i become after aiml",
+        "ai career options",
+        "machine learning careers",
+        "career opportunities in ai",
+        "career opportunities in machine learning",
+        "best careers after aiml",
+        "jobs for ai ml students",
+        "career path for aiml"
+      ],
+      "responses": [
+        "Career options in AI and technology include software developer, machine learning engineer, data analyst, data scientist, AI engineer, NLP engineer, computer vision engineer, and cloud or data engineering roles.",
+        "The best career path depends on your interests and skills. Build strong programming fundamentals, learn relevant tools, and create practical projects."
+      ]
+    },
+
+    {
+      "tag": "software_engineer",
+      "patterns": [
+        "what does a software engineer do",
+        "software engineer role",
+        "how to become software engineer",
+        "skills for software engineer",
+        "software developer skills",
+        "software engineering career",
+        "software engineer skills",
+        "what skills do software engineers need",
+        "how can i become a software engineer",
+        "software engineer roadmap",
+        "software developer roadmap",
+        "career as software engineer",
+        "what should i learn to become software engineer",
+        "software engineering jobs"
+      ],
+      "responses": [
+        "Software engineers design, develop, test, maintain, and improve software systems.",
+        "Important skills include programming, data structures and algorithms, databases, version control, debugging, problem solving, software design, and teamwork."
+      ]
+    },
+
+    {
+      "tag": "project_ideas",
+      "patterns": [
+        "what projects can i do",
+        "project ideas",
+        "student project ideas",
+        "ai project ideas",
+        "machine learning project ideas",
+        "final year project ideas",
+        "python project ideas",
+        "give me project ideas",
+        "beginner project ideas",
+        "college project ideas",
+        "software project ideas",
+        "aiml project ideas",
+        "mini project ideas",
+        "major project ideas",
+        "interesting ai projects",
+        "real world project ideas"
+      ],
+      "responses": [
+        "Project ideas include chatbots, recommendation systems, student management systems, sentiment analysis, fraud detection, image classification, data analysis dashboards, prediction systems, and automation tools.",
+        "For an AIML project, you could build a chatbot, disease prediction system, house price predictor, recommendation system, document classifier, or image recognition application."
+      ]
+    },
+
+    {
+      "tag": "final_year_project",
+      "patterns": [
+        "final year project",
+        "how to choose final year project",
+        "best final year project",
+        "aiml final year project",
+        "major project ideas",
+        "how to make a major project",
+        "final year project ideas",
+        "best project for final year",
+        "how to select project",
+        "how to choose project topic",
+        "major project for ai ml",
+        "final project for students"
+      ],
+      "responses": [
+        "Choose a project that solves a real problem, has a clear objective, uses appropriate technology, and can be completed within your available time and resources.",
+        "A strong AIML project can include data collection, preprocessing, model development, evaluation, a user interface, and proper documentation."
+      ]
+    },
+
+    {
+      "tag": "project_documentation",
+      "patterns": [
+        "how to document a project",
+        "project report",
+        "what should a project report contain",
+        "project documentation",
+        "how to write project report",
+        "project report format",
+        "project documentation format",
+        "how to prepare project report",
+        "what sections are in project report",
+        "project report structure",
+        "how to write documentation"
+      ],
+      "responses": [
+        "A project report commonly includes title, abstract, introduction, problem statement, objectives, existing system, proposed system, methodology, technologies, modules, implementation, testing, results, conclusion, and references.",
+        "Good documentation explains both what the project does and how it was designed and implemented."
+      ]
+    },
+
+    {
+      "tag": "study_tips",
+      "patterns": [
+        "how should i study",
+        "study tips",
+        "how to study programming",
+        "how to learn ai",
+        "how to learn machine learning",
+        "how to prepare for exams",
+        "how to study effectively",
+        "study plan",
+        "how can i study better",
+        "best way to study",
+        "how to learn coding",
+        "how to learn technology",
+        "how to study technical subjects",
+        "study strategy",
+        "learning tips"
+      ],
+      "responses": [
+        "Start with fundamentals, study one topic at a time, practice regularly, solve problems, and build small projects to reinforce what you learn.",
+        "For programming and AI, combine theory with hands-on practice. Write code regularly instead of only watching tutorials."
+      ]
+    },
+
+    {
+      "tag": "exam_preparation",
+      "patterns": [
+        "how to prepare for exams",
+        "exam preparation",
+        "how to study for exam",
+        "exam tips",
+        "how can i score good marks",
+        "how to prepare for semester exams",
+        "semester exam preparation",
+        "how to score high marks",
+        "how to study before exam",
+        "exam study plan",
+        "how to revise for exams",
+        "best exam preparation method",
+        "how to remember answers",
+        "how to prepare technical exams"
+      ],
+      "responses": [
+        "Start by listing the syllabus, divide topics into manageable sections, revise regularly, practice previous questions, and leave time for final revision.",
+        "For technical subjects, understand concepts first and then practice problems, diagrams, algorithms, and examples."
+      ]
+    },
+
+    {
+      "tag": "interview_preparation",
+      "patterns": [
+        "how to prepare for interview",
+        "interview preparation",
+        "technical interview tips",
+        "how to crack technical interview",
+        "software interview preparation",
+        "interview tips for fresher",
+        "how to prepare for software interview",
+        "how to prepare for job interview",
+        "technical interview preparation",
+        "fresher interview preparation",
+        "interview roadmap",
+        "how to get ready for interview",
+        "interview questions preparation"
+      ],
+      "responses": [
+        "For technical interviews, strengthen programming fundamentals, data structures, algorithms, databases, operating systems, networking, and your project knowledge.",
+        "Practice explaining your projects clearly, solve coding problems regularly, prepare common HR questions, and research the company before the interview."
+      ]
+    },
+
+    {
+      "tag": "coding_interview",
+      "patterns": [
+        "coding interview questions",
+        "how to prepare coding interview",
+        "coding interview preparation",
+        "what should i learn for coding interview",
+        "programming interview",
+        "coding test preparation",
+        "technical coding round",
+        "coding round preparation",
+        "how to prepare coding round",
+        "coding interview tips",
+        "important coding topics",
+        "coding questions for freshers"
+      ],
+      "responses": [
+        "Focus on arrays, strings, linked lists, stacks, queues, trees, graphs, sorting, searching, recursion, dynamic programming, and complexity analysis.",
+        "Practice writing clean code and explaining your approach, time complexity, and space complexity."
+      ]
+    },
+
+    {
+      "tag": "linkedin",
+      "patterns": [
+        "how to use linkedin",
+        "linkedin profile",
+        "how to make linkedin profile",
+        "linkedin for students",
+        "how to improve linkedin profile",
+        "what should i post on linkedin",
+        "linkedin tips",
+        "how to create linkedin profile",
+        "professional linkedin profile",
+        "linkedin for freshers",
+        "how to build linkedin profile",
+        "what to post on linkedin",
+        "linkedin profile tips"
+      ],
+      "responses": [
+        "A strong LinkedIn profile should include a professional photo, clear headline, education, skills, projects, certifications, internships, and a useful About section.",
+        "Students can share projects, certifications, internships, technical learning, achievements, and professional milestones on LinkedIn."
+      ]
+    },
+
+    {
+      "tag": "certifications",
+      "patterns": [
+        "are certifications important",
+        "certifications for students",
+        "which certifications should i do",
+        "best certifications for aiml",
+        "do certifications help",
+        "online certifications",
+        "certifications for freshers",
+        "free certifications",
+        "best certificates for students",
+        "which certificate is useful",
+        "certification for ai ml students",
+        "should i get certifications",
+        "are online certificates useful"
+      ],
+      "responses": [
+        "Certifications can demonstrate structured learning, but practical projects and actual skills are also very important.",
+        "Choose certifications that match your career goal and combine them with hands-on projects to demonstrate what you learned."
+      ]
+    },
+
+    {
+      "tag": "resume_projects",
+      "patterns": [
+        "should i add projects to resume",
+        "projects in resume",
+        "how many projects in resume",
+        "which projects should i add to resume",
+        "project resume",
+        "should projects be on resume",
+        "how to describe projects in resume",
+        "projects for fresher resume",
+        "best projects for resume",
+        "resume project section",
+        "how to write project description"
+      ],
+      "responses": [
+        "Yes. Projects are especially valuable for freshers because they demonstrate practical skills and problem-solving ability.",
+        "Choose projects relevant to the job and briefly explain the problem, technologies used, your contribution, and the result."
+      ]
+    },
+
+    {
+      "tag": "data_redundancy",
+      "patterns": [
+        "what is data redundancy",
+        "define data redundancy",
+        "explain data redundancy",
+        "what is redundant data",
+        "data redundancy meaning",
+        "how to remove duplicate data",
+        "duplicate data meaning",
+        "what is duplicate data",
+        "why is data redundancy bad",
+        "how to reduce data redundancy",
+        "data duplication",
+        "redundant records"
+      ],
+      "responses": [
+        "Data redundancy means the same or overlapping information is stored more than once. It can waste storage and create consistency problems.",
+        "Data redundancy can be reduced using database normalization, unique constraints, deduplication techniques, and careful data management."
+      ]
+    },
+
+    {
+      "tag": "csv",
+      "patterns": [
+        "what is csv",
+        "define csv",
+        "explain csv",
+        "what is csv file",
+        "csv meaning",
+        "how to open csv file",
+        "csv definition",
+        "comma separated values",
+        "what does csv stand for",
+        "how to read csv",
+        "how to create csv",
+        "csv file format"
+      ],
+      "responses": [
+        "CSV stands for Comma-Separated Values. It is a simple text-based format commonly used to store tabular data.",
+        "CSV files can be opened using spreadsheet applications or processed programmatically using tools such as Python and Pandas."
+      ]
+    },
+
+    {
+      "tag": "pandas",
+      "patterns": [
+        "what is pandas",
+        "define pandas",
+        "explain pandas",
+        "python pandas",
+        "what is pandas used for",
+        "pandas library",
+        "pandas definition",
+        "pandas meaning",
+        "how does pandas work",
+        "why use pandas",
+        "pandas for data analysis",
+        "pandas for csv"
+      ],
+      "responses": [
+        "Pandas is a Python library used for data manipulation and analysis. It provides structures such as DataFrame and Series.",
+        "Pandas is commonly used to read datasets, clean data, filter records, handle missing values, group data, and perform analysis."
+      ]
+    },
+
+    {
+      "tag": "numpy",
+      "patterns": [
+        "what is numpy",
+        "define numpy",
+        "explain numpy",
+        "numpy library",
+        "what is numpy used for",
+        "numpy definition",
+        "numpy meaning",
+        "python numpy",
+        "why use numpy",
+        "numpy for machine learning",
+        "numpy for data science"
+      ],
+      "responses": [
+        "NumPy is a Python library for numerical computing. It provides efficient multidimensional arrays and mathematical operations.",
+        "NumPy is widely used as a foundation for scientific computing, data analysis, and machine learning in Python."
+      ]
+    },
+
+    {
+      "tag": "matplotlib",
+      "patterns": [
+        "what is matplotlib",
+        "define matplotlib",
+        "explain matplotlib",
+        "matplotlib library",
+        "what is matplotlib used for",
+        "matplotlib definition",
+        "matplotlib meaning",
+        "python matplotlib",
+        "why use matplotlib",
+        "matplotlib for data visualization",
+        "how to plot using python"
+      ],
+      "responses": [
+        "Matplotlib is a Python library used to create charts and visualizations.",
+        "It can create line charts, bar charts, scatter plots, histograms, and many other types of visualizations."
+      ]
+    },
+
+    {
+      "tag": "statistics",
+      "patterns": [
+        "what is statistics",
+        "define statistics",
+        "explain statistics",
+        "why statistics is important in ai",
+        "statistics in machine learning",
+        "statistics meaning",
+        "statistics definition",
+        "introduction to statistics",
+        "statistics for data science",
+        "why learn statistics",
+        "uses of statistics"
+      ],
+      "responses": [
+        "Statistics is the study of collecting, analyzing, interpreting, and presenting data.",
+        "Statistics is important in data science and machine learning because it helps understand data, uncertainty, distributions, relationships, and model performance."
+      ]
+    },
+
+    {
+      "tag": "probability",
+      "patterns": [
+        "what is probability",
+        "define probability",
+        "explain probability",
+        "probability meaning",
+        "why probability is important in ai",
+        "probability in machine learning",
+        "probability definition",
+        "introduction to probability",
+        "probability for data science",
+        "why learn probability",
+        "uses of probability"
+      ],
+      "responses": [
+        "Probability measures how likely an event is to occur, usually on a scale from 0 to 1.",
+        "Probability is important in AI and machine learning for uncertainty, predictions, statistical models, and decision-making."
+      ]
+    },
+
+    {
+      "tag": "overfitting",
+      "patterns": [
+        "what is overfitting",
+        "define overfitting",
+        "explain overfitting",
+        "why does overfitting happen",
+        "how to prevent overfitting",
+        "overfitting in machine learning",
+        "overfitting definition",
+        "overfitting meaning",
+        "what causes overfitting",
+        "how can i reduce overfitting",
+        "overfitting problem"
+      ],
+      "responses": [
+        "Overfitting occurs when a machine learning model learns the training data too closely, including noise, and performs poorly on unseen data.",
+        "Overfitting can be reduced using more training data, regularization, simpler models, cross-validation, dropout for neural networks, or early stopping."
+      ]
+    },
+
+    {
+      "tag": "underfitting",
+      "patterns": [
+        "what is underfitting",
+        "define underfitting",
+        "explain underfitting",
+        "underfitting in machine learning",
+        "why does underfitting happen",
+        "underfitting definition",
+        "underfitting meaning",
+        "what causes underfitting",
+        "how to fix underfitting",
+        "underfitting problem"
+      ],
+      "responses": [
+        "Underfitting occurs when a model is too simple to capture important patterns in the training data.",
+        "Underfitting can sometimes be addressed by using a more suitable model, better features, or allowing the model to learn more effectively."
+      ]
+    },
+
+    {
+      "tag": "training_testing",
+      "patterns": [
+        "what is training data",
+        "what is testing data",
+        "training and testing data",
+        "difference between training and testing",
+        "train test split",
+        "what is validation data",
+        "training data meaning",
+        "testing data meaning",
+        "training set and test set",
+        "why split data",
+        "machine learning train test"
+      ],
+      "responses": [
+        "Training data is used to learn model parameters, while testing data is used to evaluate how well the trained model performs on unseen examples.",
+        "A validation dataset can be used during model development to tune settings before final evaluation on the test set."
+      ]
+    },
+
+    {
+      "tag": "accuracy",
+      "patterns": [
+        "what is accuracy",
+        "define accuracy in machine learning",
+        "accuracy in ml",
+        "how to measure model accuracy",
+        "what is classification accuracy",
+        "accuracy definition",
+        "accuracy meaning",
+        "model accuracy",
+        "how is accuracy calculated",
+        "why is accuracy important"
+      ],
+      "responses": [
+        "Accuracy is the proportion of predictions that a classification model gets correct out of all predictions.",
+        "Accuracy can be useful when classes are reasonably balanced, but other metrics such as precision, recall, and F1-score may be more informative for imbalanced datasets."
+      ]
+    },
+
+    {
+      "tag": "precision_recall",
+      "patterns": [
+        "what is precision",
+        "what is recall",
+        "precision and recall",
+        "difference between precision and recall",
+        "define precision recall",
+        "f1 score",
+        "what is f1 score",
+        "precision definition",
+        "recall definition",
+        "precision meaning",
+        "recall meaning",
+        "classification metrics"
+      ],
+      "responses": [
+        "Precision measures how many predicted positive cases were actually positive, while recall measures how many actual positive cases were correctly identified.",
+        "F1-score combines precision and recall into a single metric using their harmonic mean."
+      ]
+    },
+
+    {
+      "tag": "classification",
+      "patterns": [
+        "what is classification",
+        "define classification machine learning",
+        "classification in ml",
+        "what is a classification model",
+        "classification algorithm",
+        "classification definition",
+        "classification meaning",
+        "classification in machine learning",
+        "examples of classification",
+        "uses of classification",
+        "why use classification"
+      ],
+      "responses": [
+        "Classification is a supervised machine learning task where a model predicts a category or class.",
+        "Examples include spam detection, disease classification, sentiment classification, and image category prediction."
+      ]
+    },
+
+    {
+      "tag": "regression",
+      "patterns": [
+        "what is regression",
+        "define regression machine learning",
+        "regression in ml",
+        "what is regression model",
+        "regression algorithm",
+        "regression definition",
+        "regression meaning",
+        "regression in machine learning",
+        "examples of regression",
+        "uses of regression",
+        "why use regression"
+      ],
+      "responses": [
+        "Regression is a supervised machine learning task used to predict continuous numerical values.",
+        "Examples include predicting house prices, temperatures, sales, or demand."
+      ]
+    },
+
+    {
+      "tag": "clustering",
+      "patterns": [
+        "what is clustering",
+        "define clustering",
+        "clustering in machine learning",
+        "what is k means",
+        "k means clustering",
+        "unsupervised clustering",
+        "clustering definition",
+        "clustering meaning",
+        "examples of clustering",
+        "uses of clustering",
+        "why use clustering"
+      ],
+      "responses": [
+        "Clustering is an unsupervised learning technique that groups similar data points together.",
+        "K-means is a popular clustering algorithm that divides data into a chosen number of clusters based on similarity."
+      ]
+    },
+
+    {
+      "tag": "recommendation_system",
+      "patterns": [
+        "what is recommendation system",
+        "define recommendation system",
+        "how recommendation systems work",
+        "recommendation algorithm",
+        "recommendation systems in ai",
+        "recommendation system definition",
+        "recommendation system meaning",
+        "examples of recommendation systems",
+        "uses of recommendation systems",
+        "how netflix recommendations work",
+        "how product recommendations work"
+      ],
+      "responses": [
+        "A recommendation system suggests items that may be useful or interesting to a user based on data and learned patterns.",
+        "Recommendation systems are commonly used for products, movies, music, videos, news, and other personalized content."
+      ]
+    },
+
+    {
+      "tag": "chatbot",
+      "patterns": [
+        "what is chatbot",
+        "define chatbot",
+        "explain chatbot",
+        "how does chatbot work",
+        "what are chatbots",
+        "types of chatbot",
+        "chatbot meaning",
+        "chatbot definition",
+        "introduction to chatbot",
+        "why use chatbots",
+        "applications of chatbots",
+        "uses of chatbots",
+        "how are chatbots made",
+        "what can chatbots do"
+      ],
+      "responses": [
+        "A chatbot is a software application designed to communicate with users through text or voice.",
+        "Chatbots can be rule-based, retrieval-based, generative, or hybrid systems depending on how they produce responses."
+      ]
+    },
+
+    {
+      "tag": "retrieval_based_chatbot",
+      "patterns": [
+        "what is retrieval based chatbot",
+        "define retrieval based chatbot",
+        "how does retrieval chatbot work",
+        "retrieval based chatbot meaning",
+        "what is retrieval model chatbot",
+        "retrieval chatbot definition",
+        "retrieval based chatbot definition",
+        "how does a retrieval based chatbot answer",
+        "what is pattern matching chatbot",
+        "why use retrieval based chatbot"
+      ],
+      "responses": [
+        "A retrieval-based chatbot selects an appropriate response from a predefined collection based on the user's input.",
+        "This type of chatbot is predictable and useful when the possible questions and answers can be defined in advance."
+      ]
+    },
+
+    {
+      "tag": "chatbot_project",
+      "patterns": [
+        "how does this chatbot work",
+        "how did you make this chatbot",
+        "what technologies are used in this chatbot",
+        "what is the chatbot project",
+        "explain this chatbot project",
+        "chatbot project technologies",
+        "how was this chatbot developed",
+        "what technology is used for chatbot",
+        "what is used to build this chatbot",
+        "explain chatbot project",
+        "chatbot project explanation",
+        "chatbot project architecture"
+      ],
+      "responses": [
+        "This chatbot uses Python, Flask, HTML, CSS, JavaScript, and a JSON intents file. The user question is matched against predefined patterns and a relevant response is returned.",
+        "The project uses a retrieval-based approach. Flask handles the backend, JavaScript handles the chat interaction, and intents.json stores patterns and responses."
+      ]
+    },
+
+    {
+      "tag": "flask_route",
+      "patterns": [
+        "what is flask route",
+        "what is route in flask",
+        "explain flask routes",
+        "how does flask routing work",
+        "flask api route",
+        "flask route definition",
+        "route in flask meaning",
+        "what is a route in web development",
+        "how do routes work"
+      ],
+      "responses": [
+        "A Flask route connects a URL path to a Python function. When a user visits or requests that path, Flask runs the associated function.",
+        "For example, a Flask application can have a route for the homepage and another POST route for receiving chatbot messages."
+      ]
+    },
+
+    {
+      "tag": "json",
+      "patterns": [
+        "what is json",
+        "define json",
+        "explain json",
+        "json meaning",
+        "what is json used for",
+        "why use json",
+        "json definition",
+        "introduction to json",
+        "how does json work",
+        "json file meaning",
+        "what is a json file",
+        "json for beginners"
+      ],
+      "responses": [
+        "JSON stands for JavaScript Object Notation. It is a lightweight text format commonly used for storing and exchanging structured data.",
+        "JSON is easy for both humans and programs to read and is widely used in web applications and APIs."
+      ]
+    },
+
+    {
+      "tag": "api",
+      "patterns": [
+        "what is api",
+        "define api",
+        "explain api",
+        "what is an api",
+        "api meaning",
+        "why are apis used",
+        "api definition",
+        "introduction to api",
+        "how does api work",
+        "what is web api",
+        "api for beginners",
+        "uses of api",
+        "applications of api"
+      ],
+      "responses": [
+        "API stands for Application Programming Interface. An API defines how different software components can communicate with each other.",
+        "For example, a web application can use an API to send data to a backend server and receive a response."
+      ]
+    },
+
+    {
+      "tag": "testing",
+      "patterns": [
+        "what is software testing",
+        "define software testing",
+        "explain software testing",
+        "why is testing important",
+        "types of software testing",
+        "testing in software engineering",
+        "software testing definition",
+        "software testing meaning",
+        "introduction to software testing",
+        "why do we test software",
+        "testing methods",
+        "software testing types"
+      ],
+      "responses": [
+        "Software testing is the process of evaluating software to find defects and verify that it meets its requirements.",
+        "Common testing approaches include unit testing, integration testing, system testing, and acceptance testing."
+      ]
+    },
+
+    {
+      "tag": "unit_testing",
+      "patterns": [
+        "what is unit testing",
+        "define unit testing",
+        "explain unit testing",
+        "unit test meaning",
+        "why use unit testing",
+        "unit testing definition",
+        "unit testing in software",
+        "how does unit testing work",
+        "advantages of unit testing"
+      ],
+      "responses": [
+        "Unit testing checks individual functions, methods, or small components of a software application.",
+        "Unit tests help detect errors early and make it easier to verify that individual parts of a program work correctly."
+      ]
+    },
+
+    {
+      "tag": "error_handling",
+      "patterns": [
+        "what is error handling",
+        "define error handling",
+        "explain error handling",
+        "how to handle errors in python",
+        "exception handling",
+        "what is exception handling",
+        "error handling definition",
+        "error handling meaning",
+        "why is error handling important",
+        "how to handle programming errors"
+      ],
+      "responses": [
+        "Error handling is the process of detecting and responding to unexpected situations in a program.",
+        "In Python, exceptions can be handled using try, except, else, and finally blocks."
+      ]
+    },
+
+    {
+      "tag": "python_exception",
+      "patterns": [
+        "what is exception in python",
+        "python exceptions",
+        "define exception python",
+        "explain exception handling in python",
+        "try except python",
+        "python exception definition",
+        "python exception meaning",
+        "how to handle exception in python",
+        "what is try except",
+        "why use try except"
+      ],
+      "responses": [
+        "An exception is an event that interrupts the normal flow of a Python program because something unexpected occurred.",
+        "Python uses try and except blocks to catch and handle exceptions so that programs can respond gracefully to errors."
+      ]
+    },
+
+    {
+      "tag": "motivation",
+      "patterns": [
+        "motivate me",
+        "i need motivation",
+        "give me motivation",
+        "i feel like giving up",
+        "encourage me",
+        "motivation for studying",
+        "motivate me to study",
+        "i need encouragement",
+        "give me study motivation",
+        "help me stay motivated",
+        "i am feeling unmotivated",
+        "motivation for coding",
+        "motivation for programming"
+      ],
+      "responses": [
+        "Progress does not have to be perfect. Keep learning one small concept at a time and keep practicing. You are building skills with every step.",
+        "Don't compare your beginning with someone else's middle. Focus on consistent progress and keep working on small achievable goals."
+      ]
+    },
+
+    {
+      "tag": "contact",
+      "patterns": [
+        "how can i contact you",
+        "contact",
+        "contact information",
+        "phone number",
+        "email",
+        "how to contact",
+        "contact details",
+        "contact information please",
+        "how can i get contact details",
+        "where can i contact",
+        "who should i contact",
+        "contact administration"
+      ],
+      "responses": [
+        "For official enquiries, please use the organization's official website and contact information.",
+        "I don't have a personal phone number or email address. For institution-specific enquiries, please contact the relevant administration."
+      ]
+    },
+
+    {
+      "tag": "unknown_help",
+      "patterns": [
+        "i don't know what to ask",
+        "what should i ask",
+        "give me a question",
+        "tell me something",
+        "say something interesting",
+        "teach me something",
+        "i dont know what to ask",
+        "what can i learn",
+        "teach me",
+        "give me something to learn",
+        "suggest a topic",
+        "give me a topic",
+        "what should i learn"
+      ],
+      "responses": [
+        "Here's a good topic to explore: Machine Learning. You can ask me what it is, how it works, or what its types are.",
+        "Try asking me about Python, AI, machine learning, data science, DBMS, programming, projects, internships, or careers."
+      ]
+    }
+
+  ]
+}
